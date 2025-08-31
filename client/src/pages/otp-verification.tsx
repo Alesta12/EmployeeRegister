@@ -84,8 +84,8 @@ export default function OTPVerification() {
   };
 
   const handleOTPInput = (value: string) => {
-    // Allow only alphanumeric characters and limit to 6 characters
-    const alphanumericValue = value.replace(/[^A-Za-z0-9]/g, '').slice(0, 6).toUpperCase();
+    // Allow only alphanumeric characters (preserve original case)
+    const alphanumericValue = value.replace(/[^A-Za-z0-9]/g, '');
     form.setValue('otp', alphanumericValue);
   };
 
@@ -132,8 +132,7 @@ export default function OTPVerification() {
                           <Input
                             {...field}
                             data-testid="input-otp"
-                            placeholder="Enter 6-character code"
-                            maxLength={6}
+                            placeholder="Enter verification code"
                             className="pl-10 text-center text-lg font-mono tracking-widest"
                             onChange={(e) => handleOTPInput(e.target.value)}
                           />
