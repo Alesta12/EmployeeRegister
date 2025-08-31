@@ -23,7 +23,7 @@ export const insertEmployeeSchema = createInsertSchema(employees).pick({
 });
 
 export const otpVerificationSchema = z.object({
-  otp: z.string().length(6, "OTP must be exactly 6 digits"),
+  otp: z.string().length(6, "OTP must be exactly 6 characters").regex(/^[A-Za-z0-9]{6}$/, "OTP must contain only letters and numbers"),
   email: z.string().email("Please enter a valid email address"),
 });
 
