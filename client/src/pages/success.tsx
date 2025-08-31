@@ -83,27 +83,6 @@ export default function Success() {
               </div>
             </div>
 
-            {/* Action Buttons */}
-            <div className="space-y-3">
-              <Button
-                data-testid="button-register-another"
-                onClick={handleRegisterAnother}
-                className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-medium py-3"
-              >
-                <Plus className="w-4 h-4 mr-2" />
-                Register Another Employee
-              </Button>
-
-              <Button
-                data-testid="button-dashboard"
-                onClick={handleViewDashboard}
-                variant="secondary"
-                className="w-full bg-secondary hover:bg-secondary/80 text-secondary-foreground font-medium py-3"
-              >
-                <BarChart3 className="w-4 h-4 mr-2" />
-                View Employee Dashboard
-              </Button>
-            </div>
           </CardContent>
         </Card>
       </div>
